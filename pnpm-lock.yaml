@@ -196,7 +196,8 @@ settings:
 overrides:
   '@esbuild-kit/core-utils>esbuild': 0.25.12
   sharp@<0.35.5: 0.35.5
-  tar@<7.5.23: 7.5.23
+  tar@<8.0.2: 8.0.2
+  ws@>=8.0.0 <8.23.0: 8.23.0
 
 importers:
 
